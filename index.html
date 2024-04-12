@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<!--[if IE 8 ]><html dir="ltr" lang="en" class="ie8"><![endif]-->
+<!--[if IE 9 ]><html dir="ltr" lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html dir="ltr" lang="en">
+<!--<![endif]-->
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="shortcut icon" href="images/Free_Sample_By_Wix (3).jfif" type="image/x-icon">
+    <link rel="stylesheet" href="fontawesome-free-5.15.3-web/css/fontawesome.css">
+    <link rel="stylesheet" href="fontawesome-free-5.15.3-web/css/brands.css">
+    <link rel="stylesheet" href="fontawesome-free-5.15.3-web/css/solid.css">
+    <link rel="stylesheet" href="fontawesome-free-5.15.3-web/css/regular.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playball|Sofia|Quentin">
+    <title>Infinity - Perfume Store</title>
+</head>
+<body>
+    <header id="headerfixed">
+        <div class="logo">
+            <!-- <span class="fas fa-infinity"></span> -->
+            <img src="images/Free_Sample_By_Wix (3).jfif" alt="logo">
+        </div>
+        <div class="menu">
+            <ul>
+                <li>
+                    <a href="/">Home</a>
+                </li>
+                <li>
+                    <a href="#">Shop</a>
+                </li>
+                <li class="dropmenu">
+                    <a class="pages" href="#">Pages</a>
+                    <div class="dropdown">
+                        <ul>
+                            <li>
+                                <a href="#">About Us</a>
+                            </li>
+                            <li>
+                                <a href="#">F.A.Q.</a>
+                            </li>
+                            <li>
+                                <a href="#">Services</a>
+                            </li>
+                            <li class="signing">
+                                <a href="#">Sign In</a>
+                            </li>
+                            <li class="signing">
+                                <a href="#">Sign Up</a>
+                            </li>
+                            <li class="accountdis">
+                                <a href="#">My Account</a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <a href="#">Blog</a>
+                </li>
+                <li>
+                    <a href="#">Contacts</a>
+                </li>
+            </ul>
+        </div>
+        <div class="searchandcart">
+            <ul>
+                <li>
+                    <span id="spansearch" onclick="searchshow()" class="fas fa-search"></span>
+                    <div id="searchsh" class="search">
+                        <input type="search" placeholder="Search Products Here" name="" id="">
+                        <button class="fas fa-search"></button>
+                    </div>
+                </li>
+                <li>
+                    <span id="spancart" onclick="cartshow()" class="fas fa-shopping-cart"></span>
+                    <div id="cartsh" class="cart">
+                        <p>The Cart is Empty</p>
+                    </div>
+                </li>
+                <li class="acoountappear">
+                    <span onclick="accountshow()" class="fas fa-user"></span>
+                    <div class="account"></div>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <section class="slider">
+        <div class="mySlides fade my1">
+            <img src="images/image1(1).jpg" style="width:50%;height: 450px;margin: auto;">
+        </div>
+    
+        <div class="mySlides fade">
+            <img src="images/image2.jpeg" style="width:70%;height: 450px;margin: auto;">
+        </div>
+    
+        <div class="mySlides fade my2">
+            <img src="images/image5.jpg" style="width:50%;height: 450px;margin: auto;">
+        </div>
+        <!-- <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a> -->
+    </section>
+    <div style="text-align:center;height: 20px;margin-top: -20px;">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+    <section class="ourstory">
+        <div class="story_photo">
+            <img src="images/image2.jfif" alt="photo" height="200" width="200">
+        </div>
+        <div onmouseover="animation_text('story_text')" onmouseleave="animation_out('story_text')" id="story_text">
+            <span class="animation1"></span>
+            <h1>Our Little Story</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            <div class="readmore">
+                <a href="#">Read More</a>
+            </div>
+        </div>
+    </section>
+    <section id="popular_product" class="popular_product" onmouseover="animation_text('popProduct')" onmouseleave="animation_out('popProduct')">
+        <span class="animation2"></span>
+        <h1 style="text-align: center;">Popular Product</h1>
+        <div class="different_thngs">
+            <ul>
+                <li onclick="product('New')">
+                    <div id="New">
+                        New Arrival
+                    </div>
+                </li>
+                <li onclick="product('best')">
+                    <div id="best">
+                        The Best
+                    </div>
+                </li>
+                <li onclick="product('special')">
+                    <div id="special">
+                        Special Products
+                    </div>
+                </li>
+                <li onclick="product('others')">
+                    <div id="others">
+                        Other Products
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div id="the_products_arrival" class="the_products_arrival">
+            <div class="row1product">
+                <div class="product">
+                    <img src="images/product1.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 1</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product2.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 2</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product3.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 3</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product4.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 4</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row2product">
+                <div class="product">
+                    <img src="images/product5.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 5</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product6.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 6</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product7.webp" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 7</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product8.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 8</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="more">
+                <a href="#">Explore More</a>
+            </div>
+        </div>
+        <div id="the_products_best" class="the_products_best">
+            <div class="row1product">
+                <div class="product">
+                    <img src="images/product1.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 1</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product2.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 2</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product3.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 3</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product4.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 4</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row2product">
+                <div class="product">
+                    <img src="images/product5.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 5</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product6.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 6</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product7.webp" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 7</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product8.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 8</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="more">
+                <a href="#">Explore More</a>
+            </div>
+        </div>
+        <div id="the_products_special" class="the_products_special">
+            <div class="row1product">
+                <div class="product">
+                    <img src="images/product2.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 2</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product1.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 1</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product4.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 4</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product3.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 3</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row2product">
+                <div class="product">
+                    <img src="images/product6.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 6</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product5.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="far fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 5</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product8.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 8</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product7.webp" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 7</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="more">
+                <a href="#">Explore More</a>
+            </div>
+        </div>
+        <div id="the_products_other" class="the_products_other">
+            <div class="row1product">
+                <div class="product">
+                    <img src="images/product4.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 4</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product2.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 2</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product3.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 3</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product1.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 1</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row2product">
+                <div class="product">
+                    <img src="images/product8.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 8</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product6.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 6</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product7.webp" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 7</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="images/product5.jpg" height="100" width="100" alt="product1">
+                    <div class="stars">
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                        <span class="fas fa-star "></span>
+                    </div>
+                    <p><a href="#">Product 5</a></p>
+                    <div class="cart_price">
+                        <div class="flip-card">
+                            <div class="flip-card-inner">
+                              <div class="flip-card-front">
+                                <span class="fas fa-shopping-basket"></span>
+                              </div>
+                              <div class="flip-card-back">
+                                <a href="#">Add To Cart</a>
+                              </div>
+                            </div>
+                        </div>
+                        <hr/>
+                        <p>$140.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="more">
+                <a href="#">Explore More</a>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <div onmouseover="animation_text('about')" onmouseleave="animation_out('about')" class="text">
+            <span class="animation1"></span>
+            <h4>About Infinity</h4>
+            <h1>Infinity Perfume</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <div class="about_number">
+                <div class="perfume_sold">
+                    <span class="the_perfume_number"></span>
+                    <span class="the_perfume_text"></span>
+                </div>
+                <div class="years">
+                    <span class="the_year_number"></span>
+                    <span class="the_year_text"></span>
+                </div>
+            </div>
+        </div>
+        <div class="about_photo">
+            <img src="images/image2.jfif" alt="photo" height="200" width="200">
+        </div>
+    </section>
+    <section class="latest_blog">
+        <div id="blog" onmouseover="animation_text('blog')" onmouseleave="animation_out('blog')" class="text">
+            <span class="animation1"></span>
+            <h1>Latest Posts</h1>
+            <p></p>
+        </div>
+        <div class="late_photo">
+            <img src="" alt="">
+        </div>
+    </section>
+    <section class="testi">
+        <div class="allin">
+            <h1>Testimonials</h1>
+            <!-- font-family: "Quentin", sans-serif -->
+            <h4>What Our Clients Say</h4>
+            <p></p>
+            <p></p>
+        </div>
+    </section>
+    <footer>
+        <section class="beforefoot">
+            <div>
+                address
+            </div>
+            <div>
+                useful links
+            </div>
+            <div>
+                Subscribe
+            </div>
+        </section>
+        <hr>
+        <section class="creditfoot">
+            <div>Powered By Ahmed Infinity Perfume &copy; 2021</div>
+            <div>Terms and Conditions</div>
+            <div><img src="" alt="gmail"><img src="" alt="facebook"><img src="" alt="whatsapp">and so on</div>
+        </section>
+    </footer>
+    <script src="js/index.js"></script>
+</body>
+</html>
